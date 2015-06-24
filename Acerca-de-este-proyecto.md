@@ -1,4 +1,5 @@
- ISP20Mensajes: es un software que utiliza la red  de telefonía celular, diseñado por alumnos de 3 año de la carrera Técnico en Superior en Informática Aplicada/ Técnico Superior en Sistemas de Gestión,  desarrollado con el lenguaje C# sobre la plataforma .NET.
+##  ISP20Mensajes 
+Es un software que utiliza la red  de telefonía celular, diseñado por alumnos de 3 año de la carrera Técnico en Superior en Informática Aplicada/ Técnico Superior en Sistemas de Gestión,  desarrollado con el lenguaje C# sobre la plataforma .NET.
 Este software apunta a mejorar las comunicaciones Institucionales de todos los integrantes de una Comunidad Educativa 
 Los problemas de comunicación organizacional en las Instituciones Educativas generan conflictos y situaciones que atentan a los procesos de enseñanza – aprendizaje,  a la relación  con los alumnos y al buen clima educativo.
 Las novedades Institucionales, las ausencias de profesores, materiales, documentación  y bibliografía requerida por docentes y directivos serían algunas comunicaciones por SMS que se podrían informar instantáneamente y masivamente con este tipo de herramienta.
